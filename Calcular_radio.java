@@ -9,7 +9,7 @@ public static void main (String[]args){
     System.out.print("Introduce el radio: ");
     radio = scanner.nextDouble();
     resultado = PI*radio*radio;
-    System.out.print("Tu resultado es: "+resultado);
+    System.out.print("Tu resultado de tu area es: "+resultado);
 
 }
 }
