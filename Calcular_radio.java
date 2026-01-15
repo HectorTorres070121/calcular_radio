@@ -6,6 +6,7 @@ public static void main (String[]args){
     Double radio;
     Double resultado;
     //imprimimos en pantalla
+    System.out.print("Hola buenas tardes");
     System.out.print("Introduce el radio: ");
     radio = scanner.nextDouble();
     resultado = PI*radio*radio;
